@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clean Ranchi Mission | Admin Panel</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+🌿 Clean Ranchi
+
+</div>
+
+<ul>
+
+<li class="active" data-page="dashboard">
+<i class="fa-solid fa-chart-line"></i>
+<span>Dashboard</span>
+</li>
+
+<li data-page="complaints">
+<i class="fa-solid fa-triangle-exclamation"></i>
+<span>Complaints</span>
+</li>
+
+<li data-page="volunteers">
+<i class="fa-solid fa-users"></i>
+<span>Volunteers</span>
+</li>
+
+<li data-page="donations">
+<i class="fa-solid fa-hand-holding-heart"></i>
+<span>Donations</span>
+</li>
+
+<li data-page="content">
+<i class="fa-solid fa-newspaper"></i>
+<span>Website CMS</span>
+</li>
+
+<li data-page="gallery">
+<i class="fa-solid fa-images"></i>
+<span>Gallery</span>
+</li>
+
+<li data-page="events">
+<i class="fa-solid fa-calendar-days"></i>
+<span>Events</span>
+</li>
+
+<li data-page="projects">
+    <i class="fa-solid fa-seedling"></i>
+    <span>Projects</span>
+</li>
+
+<li data-page="drives">
+    <i class="fa-solid fa-truck"></i>
+    <span>Drives</span>
+</li>
+
+<li data-page="settings">
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</li>
+
+<li onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h2 id="pageTitle">
+Dashboard
+</h2>
+
+<div class="admin-info">
+
+<i class="fa-solid fa-user-shield"></i>
+
+Administrator
+
+</div>
+
+</div>
+<div class="page" id="dashboard">
+
+<div class="cards">
+
+<div class="card">
+<h3 id="totalComplaints">0</h3>
+<p>Total Complaints</p>
+</div>
+
+<div class="card">
+<h3 id="pendingComplaints">0</h3>
+<p>Pending</p>
+</div>
+
+<div class="card">
+<h3 id="progressComplaints">0</h3>
+<p>In Progress</p>
+</div>
+
+<div class="card">
+<h3 id="resolvedComplaints">0</h3>
+<p>Resolved</p>
+</div>
+<div class="card">
+    <h3 id="treeCount">0</h3>
+    <p>Trees Planted</p>
+</div>
+
+<div class="card">
+    <h3 id="dustbinCount">0</h3>
+    <p>Dustbins Installed</p>
+</div>
+<div class="card">
+    <h3 id="volunteerCount">0</h3>
+    <p>Total Volunteers</p>
+</div>
+
+<div class="card">
+    <h3 id="driveCount">0</h3>
+    <p>Total Drives</p>
+</div>
+
+<div class="card">
+    <h3 id="donationCount">₹0</h3>
+    <p>Total Donations</p>
+</div>
+</div>
+
+</div>
+<div class="page" id="complaints" style="display:none;">
+
+<h2>🚨 Complaints Management</h2>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchComplaint"
+placeholder="🔍 Search Complaint ID, Name or Issue">
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Mobile</th>
+<th>Issue</th>
+<th>Location</th>
+<th>Photo</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+</thead>
+
+<tbody id="complaintsTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<div class="page" id="volunteers" style="display:none;">
+
+<h2>🙋 Volunteer Management</h2>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Area</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="volunteersTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<div class="page" id="donations" style="display:none;">
+
+<h2>💰 Donation Management</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3 id="totalDonation">₹0</h3>
+<p>Total Donations</p>
+</div>
+
+<div class="card">
+<h3>0</h3>
+<p>Total Donors</p>
+</div>
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Donor Name</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Payment ID</th>
+</tr>
+
+</thead>
+
+<tbody id="donationTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<div class="page" id="content" style="display:none;">
+
+<h2>📰 Website Content Management</h2>
+
+<div class="cms-box">
+
+<label>Hero Title</label>
+
+<input
+type="text"
+id="heroTitle"
+placeholder="Clean Ranchi Mission">
+
+<label>Hero Subtitle</label>
+
+<textarea
+id="heroSubtitle"
+rows="3"
+placeholder="Together We Can Build a Cleaner, Greener Ranchi"></textarea>
+
+<label>Latest Announcement</label>
+
+<textarea
+id="announcement"
+rows="4"
+placeholder="Write latest announcement here..."></textarea>
+
+<button id="saveContentBtn">
+💾 Save Website Content
+</button>
+
+</div>
+
+</div>
+<div class="page" id="gallery" style="display:none;">
+
+<h2>🖼 Gallery Management</h2>
+
+<div class="cms-box">
+
+<input
+type="file"
+id="galleryImage"
+accept="image/*">
+
+<input
+type="text"
+id="galleryCaption"
+placeholder="Image Caption">
+
+<button id="uploadGalleryBtn">
+📤 Upload Image
+</button>
+
+</div>
+
+<div id="galleryContainer" class="gallery-grid"></div>
+
+</div>
+<div class="page" id="events" style="display:none;">
+
+<h2>📅 Events Management</h2>
+
+<div class="cms-box">
+
+<input
+type="text"
+id="eventTitle"
+placeholder="Event Title">
+
+<input
+type="date"
+id="eventDate">
+
+<input
+type="text"
+id="eventLocation"
+placeholder="Event Location">
+
+<textarea
+id="eventDescription"
+rows="4"
+placeholder="Event Description"></textarea>
+
+<button id="saveEventBtn">
+➕ Add Event
+</button>
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Title</th>
+
+<th>Date</th>
+
+<th>Location</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="eventsTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<div class="page" id="projects" style="display:none;">
+
+<h2>🌱 Projects Management</h2>
+<div class="cms-box">
+
+    <label>🌳 Trees Planted</label>
+    <input type="number" id="treeInput">
+
+    <label>🗑 Dustbins Installed</label>
+    <input type="number" id="dustbinInput">
+
+    <button onclick="saveCounters()">
+        Save Counts
+    </button>
+
+</div>
+<div class="cms-box">
+
+<input
+type="text"
+id="projectTitle"
+placeholder="Project Title">
+
+<textarea
+id="projectDescription"
+rows="4"
+placeholder="Project Description"></textarea>
+
+<input
+type="text"
+id="projectLocation"
+placeholder="Project Location">
+
+<button id="saveProjectBtn">
+➕ Add Project
+</button>
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Project</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="projectsTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<div class="page" id="drives" style="display:none;">
+
+<h2>🚛 Drive Management</h2>
+
+<div class="cms-box">
+
+<input type="text" id="driveTitle" placeholder="Drive Title">
+
+<input type="text" id="driveLocation" placeholder="Location">
+
+<input type="date" id="driveDate">
+
+<button onclick="addDrive()">Add Drive</button>
+
+</div>
+<input
+    type="text"
+    id="searchDrive"
+    placeholder="🔍 Search Drive by title or location">
+<h3>All Drives</h3>
+
+<div id="drivesList"></div>
+
+</div>
+<div class="page" id="settings" style="display:none;">
+
+<h2>⚙️ Website Settings</h2>
+
+<div class="cms-box">
+
+<label>Website Name</label>
+
+<input
+type="text"
+id="siteName"
+placeholder="Clean Ranchi Mission">
+
+<label>Contact Email</label>
+
+<input
+type="email"
+id="contactEmail"
+placeholder="admin@cleanranchi.in">
+
+<label>Contact Number</label>
+
+<input
+type="text"
+id="contactPhone"
+placeholder="+91 9341803422">
+
+<label>Address</label>
+
+<textarea
+id="siteAddress"
+rows="3"
+placeholder="Ranchi, Jharkhand"></textarea>
+
+<button id="saveSettingsBtn">
+💾 Save Settings
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Complaint View Modal -->
+<div id="viewModal" class="modal" style="display:none;">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2>Complaint Details</h2>
+
+        <div id="modalBody"></div>
+
+    </div>
+
+</div>
+
+
+<script type="module" src="admin.js"></script>
+</body> 
+</html>

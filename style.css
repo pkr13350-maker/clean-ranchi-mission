@@ -1,0 +1,1041 @@
+/* ===========================
+   CLEAN RANCHI MISSION
+   STYLE.CSS (PART 1)
+=========================== */
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5fff6;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#0b8a49,#34a853);
+    color:#fff;
+}
+
+/* ===================
+   NAVBAR
+=================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    position:sticky;
+    top:0;
+    background:#0b8a49;
+    z-index:999;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+}
+
+/* Hamburger */
+
+.menu-btn{
+    font-size:34px;
+    color:white;
+    cursor:pointer;
+    user-select:none;
+}
+
+/* Overlay */
+
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    z-index:998;
+}
+
+.overlay.active{
+    opacity:1;
+    visibility:visible;
+}
+
+/* Sidebar */
+
+.menu{
+
+    position:fixed;
+
+    top:0;
+
+    left:-270px;
+
+    width:260px;
+
+    height:100vh;
+
+    background:#0b8a49;
+
+    list-style:none;
+
+    padding-top:20px;
+
+    transition:.35s;
+
+    z-index:999;
+
+    overflow-y:auto;
+
+}
+
+/* Open Sidebar */
+
+.menu.active{
+
+    left:0;
+
+}
+
+/* Close Button */
+
+.close-btn{
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    padding:18px 25px;
+
+    cursor:pointer;
+
+}
+
+
+/* Menu Items */
+
+.menu li{
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+.menu li a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 25px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.menu li a:hover{
+
+    background:#08753d;
+
+}
+
+/* ===================
+   HERO
+=================== */
+
+.hero-text{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.hero-text h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.hero-text p{
+
+    font-size:22px;
+
+}
+
+.hero{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.hero h2{
+
+    font-size:36px;
+
+    color:#0b8a49;
+
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    font-size:20px;
+
+}
+
+/* Buttons */
+
+.btn{
+
+    display:inline-block;
+
+    margin:12px;
+
+    padding:14px 28px;
+
+    background:#0b8a49;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#08753d;
+
+    transform:translateY(-3px);
+
+}
+
+/* Section */
+
+section{
+
+    padding:60px 20px;
+
+    text-align:center;
+
+}
+/* ===========================
+   PROJECTS
+=========================== */
+
+.projects{
+    background:#f5f5f5;
+}
+
+.projects h2{
+    color:#0b8a49;
+    font-size:38px;
+    margin-bottom:35px;
+}
+
+.project-card{
+    max-width:420px;
+    margin:25px auto;
+    padding:25px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 24px rgba(0,0,0,.18);
+}
+
+.project-card h3{
+    color:#0b8a49;
+    margin-bottom:12px;
+    font-size:26px;
+}
+
+.project-card p{
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+/* ===========================
+   DONATION SECTION
+=========================== */
+
+.donation-box{
+    max-width:700px;
+    margin:30px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+}
+
+.progress-bar{
+    width:100%;
+    height:22px;
+    background:#ddd;
+    border-radius:30px;
+    overflow:hidden;
+    margin:20px 0;
+}
+
+.progress{
+    height:100%;
+    width:12.5%;
+    background:#0b8a49;
+}
+
+/* ===========================
+   DONOR SEARCH
+=========================== */
+
+.search-box{
+    width:90%;
+    max-width:450px;
+    padding:14px;
+    margin:20px auto;
+    display:block;
+    border:2px solid #0b8a49;
+    border-radius:10px;
+    font-size:17px;
+    outline:none;
+}
+
+.search-box:focus{
+    box-shadow:0 0 10px rgba(11,138,73,.3);
+}
+
+/* ===========================
+   DONOR TABLE
+=========================== */
+
+.table-container{
+    overflow-x:auto;
+}
+
+.donor-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.donor-table th{
+    background:#0b8a49;
+    color:white;
+}
+
+.donor-table th,
+.donor-table td{
+    padding:14px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+.donor-table tr:nth-child(even){
+    background:#f6f6f6;
+}
+
+.donor-table tr:hover{
+    background:#e8f8ec;
+}
+
+/* ===========================
+   CONTACT FORM
+=========================== */
+
+.contact-form{
+    max-width:600px;
+    margin:25px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+.contact-form textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+
+}
+
+.contact-form button{
+
+    background:#0b8a49;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+    background:#08753d;
+
+}
+
+/* ===========================
+   SOCIAL LINKS
+=========================== */
+
+.social{
+
+    margin-top:20px;
+
+}
+
+.social a{
+
+    display:inline-block;
+
+    margin:10px;
+
+    color:#0b8a49;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.social a:hover{
+
+    color:#08753d;
+
+}
+/* ===========================
+   IMPACT MAP
+=========================== */
+
+#impact-map{
+    background:#f7fff7;
+}
+
+.impact-card{
+    max-width:450px;
+    margin:25px auto;
+    padding:25px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.impact-card:hover{
+    transform:translateY(-6px);
+}
+
+iframe{
+    width:100%;
+    max-width:1000px;
+    height:450px;
+    border:none;
+    border-radius:18px;
+    margin-top:20px;
+}
+
+/* ===========================
+   CLEANLINESS DRIVES
+=========================== */
+
+#drives{
+    background:#f8fff8;
+}
+
+.drive-card{
+    max-width:700px;
+    margin:30px auto;
+    padding:30px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.drive-card:hover{
+    transform:translateY(-6px);
+}
+
+.drive-card h3{
+    color:#0b8a49;
+    margin-bottom:15px;
+}
+
+.drive-card p{
+    margin:10px 0;
+}
+
+/* ===========================
+   TEAM
+=========================== */
+
+.team-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.team-card{
+    width:260px;
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-8px);
+}
+
+.team-card h3{
+    color:#0b8a49;
+    margin-bottom:10px;
+}
+
+/* ===========================
+   EVENTS
+=========================== */
+
+.events{
+    background:#ffffff;
+}
+
+.event-card{
+    max-width:420px;
+    margin:25px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-6px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+    margin-top:40px;
+}
+
+footer a{
+    color:#8df5a5;
+    text-decoration:none;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   BACK TO TOP
+=========================== */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#0b8a49;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+#topBtn:hover{
+    background:#08753d;
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark section{
+    background:#1d1d1d;
+}
+
+.dark .project-card,
+.dark .impact-card,
+.dark .team-card,
+.dark .drive-card,
+.dark .event-card,
+.dark .donation-box{
+    background:#2b2b2b;
+    color:white;
+}
+
+.dark footer{
+    background:#000;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+    padding:15px;
+}
+
+.logo{
+    font-size:18px;
+}
+
+.hero-text h1{
+    font-size:34px;
+}
+
+.hero-text p{
+    font-size:18px;
+}
+
+.hero h2{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.projects h2,
+#impact-map h2,
+#drives h2{
+    font-size:30px;
+}
+
+.team-card,
+.project-card,
+.drive-card,
+.impact-card,
+.event-card{
+    width:95%;
+}
+
+iframe{
+    height:300px;
+}
+
+.btn{
+    display:block;
+    width:90%;
+    margin:12px auto;
+    text-align:center;
+}
+
+.contact-form{
+    width:95%;
+}
+
+}
+
+/* Desktop Menu */
+
+@media(min-width:769px){
+
+.menu-btn{
+    display:none;
+}
+
+.menu{
+    position:static;
+    width:auto;
+    height:auto;
+    display:flex;
+    background:none;
+    padding:0;
+    margin-left:auto;
+}
+
+.menu li{
+    border:none;
+}
+
+.menu li a{
+    padding:10px 15px;
+    color:white;
+}
+
+.close-btn{
+    display:none;
+}
+
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 998;
+}
+
+.overlay.active{
+    opacity: 1;
+    visibility: visible;
+}
+
+
+#user-login,
+#admin-login{
+    padding:60px 20px;
+    background:#f7fff7;
+}
+
+#admin-login{
+    background:#eef9ee;
+}
+
+.contact-form{
+    max-width:450px;
+    margin:25px auto;
+}
+
+.contact-form input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    background:#0b8a49;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#08753d;
+}
+#complaint{
+
+background:#f8fff8;
+
+padding:60px 20px;
+
+}
+
+#complaint select{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+}
+
+#complaint textarea{
+
+width:100%;
+
+padding:15px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+margin:10px 0;
+
+}
+
+#complaint input[type=file]{
+
+margin:10px 0;
+
+}
+/* ==========================
+   ADMIN DASHBOARD
+========================== */
+
+.admin-header{
+background:#2e7d32;
+color:#fff;
+padding:20px;
+text-align:center;
+}
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.dashboard-card{
+background:#fff;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.admin-search{
+padding:20px;
+}
+
+.admin-search input{
+width:100%;
+padding:12px;
+font-size:16px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.admin-table{
+overflow-x:auto;
+padding:20px;
+}
+
+.admin-table table{
+width:100%;
+border-collapse:collapse;
+}
+
+.admin-table th,
+.admin-table td{
+padding:12px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+.admin-table th{
+background:#2e7d32;
+color:white;
+}
+
+.admin-table select,
+.admin-table button{
+padding:8px;
+border-radius:6px;
+}
+/* ===========================
+   Complaint View Modal
+=========================== */
+
+.modal{
+    display:none;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    z-index:9999;
+}
+
+.modal-content{
+    background:#fff;
+    width:90%;
+    max-width:600px;
+    margin:40px auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+.close{
+    float:right;
+    font-size:28px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.modal img{
+    width:100%;
+    border-radius:10px;
+    margin-top:15px;
+}
+/* Citizen Dashboard Buttons */
+
+.header-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:15px;
+    flex-wrap:wrap;
+}
+
+.header-buttons button{
+
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+
+}
+
+.header-buttons button:hover{
+
+    background:#084298;
+
+}
+.admin-stats{
+    background:#fff;
+    padding:20px;
+    margin-top:30px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.admin-stats h2{
+    margin-bottom:15px;
+}
+
+.admin-stats input{
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.admin-stats button{
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.admin-stats button:hover{
+    background:#084298;
+}
+.gallery-preview{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding:10px;
+    scroll-behavior:smooth;
+}
+
+.gallery-preview::-webkit-scrollbar{
+    display:none;
+}
+
+.gallery-card{
+    min-width:250px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    flex-shrink:0;
+}
+
+.gallery-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    display:block;
+}

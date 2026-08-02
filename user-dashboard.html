@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Citizen Dashboard | Clean Ranchi Mission</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="admin-header">
+
+<h1>🏙️ Clean Ranchi Mission</h1>
+
+<h2>Citizen Dashboard</h2>
+
+<div class="header-buttons">
+
+<button onclick="window.location.href='index.html#complaint'">
+➕ Register New Complaint
+</button>
+
+<button onclick="logout()">
+🚪 Logout
+</button>
+
+</div>
+
+</header>
+
+<section class="dashboard">
+
+<div class="dashboard-card">
+<h2 id="totalMyComplaints">0</h2>
+<p>📋 Total Complaints</p>
+</div>
+
+<div class="dashboard-card">
+<h2 id="pendingMyComplaints">0</h2>
+<p>🟡 Pending</p>
+</div>
+
+<div class="dashboard-card">
+<h2 id="resolvedMyComplaints">0</h2>
+<p>🟢 Resolved</p>
+</div>
+
+</section>
+
+<section class="admin-table">
+
+<h2>📋 My Complaints</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Complaint ID</th>
+<th>Issue</th>
+<th>Location</th>
+<th>Status</th>
+<th>Photo</th>
+
+</tr>
+
+</thead>
+
+<tbody id="myComplaintsTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<script type="module" src="user.js"></script>
+
+</body>
+
+</html>

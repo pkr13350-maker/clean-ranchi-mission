@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clean Ranchi Mission</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ==========================
+     HEADER
+========================== -->
+
+<header id="home">
+
+<nav class="navbar">
+
+<div class="logo">
+🌿 Clean Ranchi Mission
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">
+☰
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+<ul class="menu" id="menu">
+
+<li class="close-btn" onclick="toggleMenu()">
+✕ Close
+</li>
+
+<li><a href="#home" onclick="toggleMenu()">🏠 Home</a></li>
+
+<li><a href="#about" onclick="toggleMenu()">🌿 About</a></li>
+
+<li><a href="#projects" onclick="toggleMenu()">🚮 Projects</a></li>
+
+<li><a href="#donate" onclick="toggleMenu()">💚 Donate</a></li>
+
+<li><a href="#impact-map" onclick="toggleMenu()">📍 Impact Map</a></li>
+
+<li><a href="#drives" onclick="toggleMenu()">🧹 Drives</a></li>
+
+<li><a href="#volunteer-register" onclick="toggleMenu()">🙋 Volunteer</a></li>
+
+<li><a href="#gallery" onclick="toggleMenu()">📸 Gallery</a></li>
+
+<li><a href="#team" onclick="toggleMenu()">👨‍👩‍👧 Team</a></li>
+<li><a href="#complaint" onclick="toggleMenu()">🚨 Report Issue</a></li>
+<li><a href="#user-login" onclick="toggleMenu()">👤 User Login</a></li>
+
+<li><a href="#admin-login" onclick="toggleMenu()">🔐 Admin Login</a></li>
+
+<li><a href="#contact" onclick="toggleMenu()">📞 Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="hero-text">
+
+<h1>Clean Ranchi Mission</h1>
+
+<p>
+
+Together We Can Build a Cleaner, Greener and Healthier Ranchi.
+
+</p>
+
+<a href="#donate" class="btn">
+
+Donate Now
+
+</a>
+
+<a href="#volunteer-register" class="btn">
+
+Become a Volunteer
+
+</a>
+
+</div>
+
+</header>
+
+<!-- ==========================
+     ABOUT
+========================== -->
+
+<section id="about">
+
+<h2>🌿 About Our Mission</h2>
+
+<p>
+
+Clean Ranchi Mission is a citizen-led social initiative dedicated to making Ranchi cleaner, greener and more sustainable.
+
+Every donation is used transparently for installing public dustbins, organizing cleanliness drives, planting trees, conducting awareness campaigns and improving public spaces.
+
+</p>
+
+</section>
+
+<!-- ==========================
+     LIVE DASHBOARD
+========================== -->
+
+<section>
+
+<h2>📊 Live Dashboard</h2>
+
+<div class="team-container">
+
+<div class="team-card">
+<h3 id="liveDonations">₹0</h3>
+<p>Total Donations</p>
+</div>
+<div class="team-card">
+    <h3 id="liveTrees">0</h3>
+    <p>Trees Planted</p>
+</div>
+<div class="team-card">
+<h3 id="liveDrives">0</h3>
+<p>Total Drives</p>
+</div>
+
+<div class="team-card">
+<h3 id="liveVolunteers">0</h3>
+<p>Volunteers</p>
+</div>
+
+<div class="team-card">
+<h3 id="liveDustbins">0</h3>
+<p>Dustbins Installed</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     PROJECTS
+========================== -->
+
+<section class="projects" id="projects">
+
+<h2>🌍 Our Projects</h2>
+
+<div class="project-card">
+
+<h3>🗑 Public Dustbins</h3>
+
+<p>
+
+Installing smart public dustbins in important locations across Ranchi.
+
+</p>
+
+<a href="#donate" class="btn">
+
+Support Project
+
+</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>🌳 Tree Plantation</h3>
+
+<p>
+
+Planting trees to improve air quality and create a greener Ranchi.
+
+</p>
+
+<a href="#volunteer-register" class="btn">
+
+Join Campaign
+
+</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>🧹 Cleanliness Drives</h3>
+
+<p>
+
+Weekly cleaning drives involving volunteers across different areas.
+
+</p>
+
+<a href="#drives" class="btn">
+
+View Drives
+
+</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>♻ Waste Awareness</h3>
+
+<p>
+
+Educating citizens about waste segregation, recycling and cleanliness.
+
+</p>
+
+<a href="#contact" class="btn">
+
+Learn More
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     DONATION
+========================== -->
+
+<section id="donate">
+
+<h2>💚 Support Clean Ranchi Mission</h2>
+
+<p>
+
+Every rupee donated is used only for public welfare activities.
+
+</p>
+
+<div class="donation-box">
+
+<h3>Campaign Goal</h3>
+
+<div class="progress-bar">
+
+<div class="progress"></div>
+
+</div>
+
+<p>
+
+<strong>₹12,500 Raised</strong> of ₹1,00,000 Goal
+
+</p>
+
+<a href="#" class="btn">
+
+Donate via UPI
+
+</a>
+
+<a href="#" class="btn">
+
+Donate Online
+
+</a>
+
+</div>
+
+</section>
+<!-- ==========================
+     DONOR WALL
+========================== -->
+
+<section id="donors">
+
+<h2>🏆 Donor Wall</h2>
+
+<p>
+We maintain complete transparency by displaying all donations.
+</p>
+
+<input
+type="text"
+id="donorSearch"
+placeholder="🔍 Search by Donor ID or Name..."
+onkeyup="searchDonor()"
+class="search-box">
+
+<div class="table-container">
+
+<table class="donor-table" id="donorTable">
+
+<tr>
+<th>Donor ID</th>
+<th>Name</th>
+<th>Amount</th>
+<th>Date</th>
+</tr>
+<tr id="noDonationRow">
+<td colspan="4" style="text-align:center;padding:20px;">
+No donations received yet.<br>
+    Be the first person to support Clean Ranchi Mission!
+</td>
+</tr>
+</table>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     IMPACT MAP
+========================== -->
+
+<section id="impact-map">
+
+<h2>📍 Impact Map</h2>
+
+<p>
+Track where donations have been used across Ranchi.
+</p>
+
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14569.65309574067!2d85.3096!3d23.3441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e158b5c5f1fd%3A0x6d70c2d4d07c7b0!2sRanchi!5e0!3m2!1sen!2sin!4v1722300000000"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+<h3>Completed Projects</h3>
+
+<div class="impact-card">
+
+<h3>🗑 Dustbin DB001</h3>
+
+<p><strong>Location:</strong> Albert Ekka Chowk</p>
+
+<p><strong>Status:</strong> 🟢 Active</p>
+
+<p><strong>Installed:</strong> 10 August 2026</p>
+
+<p><strong>Funded From:</strong> Public Donations</p>
+
+<a href="#" class="btn">View Location</a>
+
+</div>
+
+<div class="impact-card">
+
+<h3>🌳 Tree TR001</h3>
+
+<p><strong>Location:</strong> Morabadi Ground</p>
+
+<p><strong>Status:</strong> 🌱 Healthy</p>
+
+<p><strong>Planted:</strong> 12 August 2026</p>
+
+<p><strong>Funded From:</strong> Public Donations</p>
+
+<a href="#" class="btn">View Location</a>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     CLEANLINESS DRIVES
+========================== -->
+
+<section id="drives">
+
+<h2>🧹 Cleanliness Drives</h2>
+
+<p>
+See details of all cleanliness drives conducted under Clean Ranchi Mission.
+</p>
+<div id="publicDrives">
+
+<p>Loading drives...</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     GALLERY
+========================== -->
+<section id="gallery">
+
+    <h2>📸 Gallery</h2>
+
+<div id="galleryContainer" class="gallery-preview"></div>
+
+<div style="text-align:center;margin-top:25px;">
+    <a href="gallery.html" class="btn">
+        View More →
+    </a>
+</div>
+
+</section>
+
+<!-- ==========================
+     TEAM
+========================== -->
+
+<section id="team">
+
+<h2>👨‍👩‍👧‍👦 Our Team</h2>
+
+<div class="team-container">
+
+<div class="team-card">
+<h3>Prashant Kumar</h3>
+<p>Founder</p>
+</div>
+
+<div class="team-card">
+<h3>Volunteer Coordinator</h3>
+<p>Managing Drives</p>
+</div>
+
+<div class="team-card">
+<h3>Awareness Team</h3>
+<p>Public Awareness Campaigns</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     VOLUNTEER
+========================== -->
+
+<section id="volunteer-register">
+
+<h2>🙋 Become a Volunteer</h2>
+
+<p>
+Join us to make Ranchi cleaner and greener.
+</p>
+
+<form id="volunteerForm" class="contact-form">
+
+<input type="text" id="volName" placeholder="Full Name" required>
+
+<input type="email" id="volEmail" placeholder="Email Address" required>
+
+<input type="tel" id="volPhone" placeholder="Phone Number" required>
+
+<input type="text" id="volArea" placeholder="Area / Locality">
+
+<button type="submit">
+
+Register Now
+
+</button>
+
+</form>
+
+</section>
+<!-- ==========================
+     CONTACT
+========================== -->
+<section id="admin-login">
+
+<h2>🔐 Admin Login</h2>
+
+<form class="contact-form" id="adminLoginForm">
+
+<input
+type="email"
+id="adminEmail"
+placeholder="Admin Email"
+required>
+
+<input
+type="password"
+id="adminPassword"
+placeholder="Password"
+required>
+
+<button type="submit">
+Admin Login
+</button>
+
+</form>
+
+</section>
+<section id="user-login">
+
+<h2>👤 Citizen Login</h2>
+
+<form class="contact-form" id="userLoginForm">
+
+<input
+type="email"
+id="userEmail"
+placeholder="Email Address"
+required>
+
+<input
+type="password"
+id="userPassword"
+placeholder="Password"
+required>
+
+<button type="submit">
+Login
+</button>
+
+<p style="text-align:center;margin-top:15px;">
+Don't have an account?
+<a href="#user-signup">Create Account</a>
+</p>
+
+</form>
+
+<p style="margin-top:15px;">
+<a href="#" onclick="forgotPassword()">
+Forgot Password?
+</a>
+</p>
+</section>
+
+<section id="user-signup">
+
+<h2>📝 Citizen Registration</h2>
+
+<form class="contact-form" id="signupForm">
+
+<input
+type="text"
+id="signupName"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="signupEmail"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+id="signupMobile"
+placeholder="Mobile Number"
+required>
+
+<input
+type="password"
+id="signupPassword"
+placeholder="Password"
+required>
+
+<input
+type="password"
+id="signupConfirmPassword"
+placeholder="Confirm Password"
+required>
+
+<button type="submit">
+Create Account
+</button>
+
+</form>
+
+</section>
+<section id="complaint">
+
+<h2>🚨 Citizen Complaint Portal</h2>
+
+<p>
+Report cleanliness issues in your area. Our team will review and take action.
+</p>
+
+<form class="contact-form" id="complaintForm">
+
+<input type="text" id="name" placeholder="Your Full Name" required>
+
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+<select id="issue" required>
+<option value="">Select Issue</option>
+<option>🗑 Garbage on Road</option>
+<option>🚮 Overflowing Dustbin</option>
+<option>🌳 Fallen Tree</option>
+<option>🧹 Dirty Public Place</option>
+<option>♻ Other</option>
+</select>
+
+<input type="text" id="location" placeholder="Location / Area" required>
+
+<input type="file" id="photo" accept="image/*">
+
+<textarea id="description" placeholder="Describe the issue..." rows="5" required></textarea>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+</section>
+<h2>📋 Track Complaint</h2>
+
+<input
+type="text"
+id="complaintID"
+class="search-box"
+placeholder="Enter Complaint ID">
+
+<button class="btn" onclick="trackComplaint()">
+Track Status
+</button>
+
+<div id="statusResult"></div>
+<section id="contact">
+
+<h2>📞 Contact Us</h2>
+
+<p>
+Have questions or suggestions? Contact the Clean Ranchi Mission team.
+</p>
+</section>
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+<div class="social">
+
+<a href="#">Facebook</a>
+
+<a href="#">Instagram</a>
+
+<a href="#">Twitter</a>
+
+<a href="#">YouTube</a>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     LATEST NEWS
+========================== -->
+
+<section class="events">
+
+<h2>📰 Latest Updates</h2>
+
+<div id="eventsContainer"></div>
+
+<div class="event-card">
+
+<h3>Tree Plantation Campaign</h3>
+
+<p>
+🌳 500 trees will be planted this month.
+</p>
+
+<a href="#volunteer-register" class="btn">
+Participate
+</a>
+
+</div>
+
+</section>
+
+
+
+<!-- ==========================
+     GOOGLE MAP
+========================== -->
+
+<section>
+
+<h2>🗺 Clean Ranchi Headquarters</h2>
+
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14569.65309574067!2d85.3096!3d23.3441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e158b5c5f1fd%3A0x6d70c2d4d07c7b0!2sRanchi!5e0!3m2!1sen!2sin!4v1722300000000"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</section>
+
+<!-- ==========================
+     BACK TO TOP
+========================== -->
+
+<button id="topBtn" onclick="scrollToTop()">
+↑
+</button>
+
+<!-- ==========================
+     FOOTER
+========================== -->
+
+<footer>
+
+<p>
+© 2026 Clean Ranchi Mission. All Rights Reserved.
+</p>
+
+<p>
+Together We Can Build a Cleaner and Greener Ranchi 🌿
+</p>
+
+</footer>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
